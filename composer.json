@@ -1,0 +1,28 @@
+{
+  "name": "awesome-motive/challenge-plugin",
+  "description": "API-based WordPress plugin for Awesome Motive challenge",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "André Nascimento",
+      "email": "andre@example.com"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  },
+  "require-dev": {
+    "squizlabs/php_codesniffer": "^3.7",
+    "phpstan/phpstan": "^1.10"
+  },
+  "autoload": {
+    "psr-4": {
+      "AwesomeMotive\\ChallengePlugin\\": "src/"
+    }
+  },
+  "scripts": {
+    "phpcs": "phpcs --standard=WordPress src/",
+    "phpstan": "phpstan analyse src/"
+  }
+}

@@ -1,0 +1,98 @@
+# ==================================
+# Dependencies
+# ==================================
+/vendor/
+/node_modules/
+
+# ==================================
+# Build artifacts (source maps only)
+# ==================================
+# Manter arquivos compilados (.js, .css, .asset.php) para distribuição
+# Ignorar apenas source maps
+*.js.map
+*.css.map
+
+# ==================================
+# Cache & Temp
+# ==================================
+/node_modules/.cache/
+.cache/
+*.cache
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ==================================
+# Environment & Secrets
+# ==================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ==================================
+# OS Files
+# ==================================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ==================================
+# IDE & Editors
+# ==================================
+/.idea/
+/.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+.project
+.settings/
+.buildpath
+
+# ==================================
+# Logs
+# ==================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+error_log
+debug.log
+
+# ==================================
+# Testing & Coverage
+# ==================================
+/coverage/
+/.nyc_output/
+/phpunit.xml
+/.phpunit.cache/
+/tests/_output/
+
+# ==================================
+# WordPress Development
+# ==================================
+# wp-env (Docker environment)
+/.wp-env/
+
+# ==================================
+# Misc
+# ==================================
+.sass-cache/
+.stylelintcache
+.eslintcache
