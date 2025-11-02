@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: André Nascimento - Awesome Motive Challenge Plugin
- * Plugin URI: https://github.com/andrenascimento/awesome-motive-plugin
+ * Plugin URI: https://github.com/andrenascimento0312/awesome-motive-challenge-gutenberg-block-plugin
  * Description: API-based WordPress plugin that retrieves data from remote endpoint and displays it via Gutenberg block and admin page.
  * Version: 1.0.0
  * Requires at least: 6.0
